@@ -37,10 +37,6 @@ Python 3.10+. Scoring scripts use only the standard library.
 - Resampling code for the Macro-F1 bootstrap, permutation tests, and Spearman
   estimates.
 
-## License
-
-MIT. No third-party question text is distributed.
-
 ## Citation
 
 ```bibtex
